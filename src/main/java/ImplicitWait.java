@@ -23,7 +23,7 @@ public class ImplicitWait {
 
         // Find password
         driver.findElement(By.id("password"))
-                .sendKeys("Venky Arepalli@20");
+                .sendKeys("Venky Arepalli20");
 
         // Click Login
         driver.findElement(By.id("login"))
